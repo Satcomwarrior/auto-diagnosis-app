@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 2007 Kia Master Tech - Live Diagnosis",
+  "description": "A conversational AI simulating a veteran Kia Master Technician from 2007. Diagnose your vehicle issues with real-time voice interaction using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
